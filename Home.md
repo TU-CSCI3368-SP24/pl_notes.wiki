@@ -2,4 +2,4 @@ Welcome to the pl_notes wiki! WE will collect lecture notes here.
 
 # Topics
 * [Lexing](Lexing)
-* [State Machines](State Machines)
+* [State Machines](StateMachines)
