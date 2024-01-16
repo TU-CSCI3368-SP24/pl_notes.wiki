@@ -10,7 +10,7 @@
 #### Alphabet 
 - A set _sigma_ of letters
 #### Transitions
-- represented as relations/functions, _delta_: Q x Sigma -> Q
+- represented as relations/functions, _delta_: Q x Sigma -> Q &emsp;( given a set of states and a character return a set of states )
 - state machine needs to have a transition from every state on every character in the alphabet 
 #### Start States
 - an initial state _q_0_
@@ -33,7 +33,7 @@ Given a DFA _A_ and a word _w_, the run of _A_ on _w_ is the sequence of states 
 - also has five parts
 - a set Q of states
 - a set Sigma of letters
-- a transition function Delta: Q x Sigma -> P(Q)
+- a transition function Delta: Q x Sigma -> P(Q) &emsp;( given a set of states and a character return the **powerset** of states )
 - an initial state q_0 &emsp;(can be a set)
 - and a set of accepting states F
 
@@ -45,6 +45,10 @@ For example, for a run on an NFA:
 
 **All NFAs can be converted into an equivalent DFA**
 
+For any state machine it does not matter how you reach an accept state - so long as you reach one
+- because of this, in NFAs we can merge repetitive children in the tree and form a directed acyclic graph (DAG)
+  - similar to a tree but a node can have two parents
+- 
 
 
 
