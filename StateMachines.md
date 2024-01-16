@@ -1,9 +1,33 @@
 
 # State Machines
 
+## Today's Notetakers: 
+- Nathan Early 
+- Wen Lee
+
+
+### Introduction + (1) Syntax and (2) Semantics
+- Syntax: the shape of things, this will be broken into two parts
+     - 1) Lexing: recognizing words 
+          - Appropriate words in the language
+     - 2) Parsing: recognizing “sentences”
+          - Compound words within the language
+          - Compositional structure of our language 
+- Semantics: the meaning of things
+- Programming languages vs human language
+     - Programming language has good structure and direct 
+     - human languages tend to have arbitrary structure and semantic is not compositional 
+          - this means that human language relies on subtext and denotation more than direct meaning sometimes
+ 
+#### Lexing
+- Taking a stream of characters to stream of tokens 
+     - Token: 
+          - Category or type and string or lexeme (“” or <>)
+               - Ex: <integer “3231”> 
+
 ### Deterministic Finite Automaton (DFA) 
 **Example (theoretical syntax):** ( {q,r}, {a,b}, {(q,a,r)}, q, {r} )
-- has five parts, **states**, **alphabet**, **transitions**, **start**, **accepting**
+- has five parts, **states**, **alphabet**, **transitions**, **initial / star states**, **accepting state(s)**
 
 #### States
 - a set _Q_ of states
