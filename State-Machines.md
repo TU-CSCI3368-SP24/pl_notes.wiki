@@ -12,9 +12,9 @@
 #### Transitions
 - represented as relations/functions, _delta_: Q x Sigma -> Q
 - state machine needs to have a transition from every state on every character in the alphabet 
-#### Start
+#### Start States
 - an initial state _q_0_
-#### Accepting
+#### Accept States
 - a set of accepting or final states _F_
 - an input string is accepted if it terminates in an accept state
 
