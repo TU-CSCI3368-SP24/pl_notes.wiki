@@ -75,4 +75,8 @@ For any state machine it does not matter how you reach an accept state - so long
 
 
 
+**Today's Notes attached below**
+**Examples explained in class written in detail : [Wen Personal Notes](https://docs.google.com/document/d/1dMqONfMqweN2ueaJ8w75hmSRIf8qZXpCVbuooZVVtbA/edit?usp=sharing)
+![Programming Languages Page-1- 1705440038253](https://github.com/TU-CSCI3368-SP24/pl_notes/assets/69739390/c177ce8e-8e48-493d-b6a1-4e5197256bf5)
+
 
