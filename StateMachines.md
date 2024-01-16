@@ -23,7 +23,7 @@
 - Taking a stream of characters to stream of tokens 
      - Token: 
           - Category or type and string or lexeme (“” or <>)
-               - Ex: <integer “3231”> 
+               - Ex: <integer,“3231”> 
 
 ### Deterministic Finite Automaton (DFA) 
 **Example (theoretical syntax):** ( {q,r}, {a,b}, {(q,a,r)}, q, {r} )
