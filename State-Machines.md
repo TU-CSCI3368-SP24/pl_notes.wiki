@@ -1,0 +1,50 @@
+
+# State Machines
+
+### Deterministic Finite Automaton (DFA) 
+**Example (theoretical syntax):** ( {q,r}, {a,b}, {(q,a,r)}, q, {r} )
+- has five parts, **states**, **alphabet**, **transitions**, **start**, **accepting**
+
+#### States
+- a set _Q_ of states
+#### Alphabet 
+- A set _sigma_ of letters
+#### Transitions
+- represented as relations/functions, _delta_: Q x Sigma -> Q
+- state machine needs to have a transition from every state on every character in the alphabet 
+#### Start
+- an initial state _q_0_
+#### Accepting
+- a set of accepting or final states _F_
+- an input string is accepted if it terminates in an accept state
+
+**For example:**
+Given a DFA _A_ and a word _w_, the run of _A_ on _w_ is the sequence of states _p_0...p_n_
+
+**where:**
+
+&emsp;1) _p_0_ = q_0 &emsp;( _p_0_ is the start state )
+
+&emsp;2) _p_i_ = delta(p_{i-1}, w_{i-1})
+
+&emsp;3) the run is accepted if _p_n_ is an element of _F_ &emsp;( accept the input string if the terminal character of the string exists in the set of accept states )
+
+### Non Deterministic Finite Automaton (NFA)
+- also has five parts
+- a set Q of states
+- a set Sigma of letters
+- a transition function Delta: Q x Sigma -> P(Q)
+- an initial state q_0 &emsp;(can be a set)
+- and a set of accepting states F
+
+For example, for a run on an NFA:
+
+&emsp;1) p_0 = q_0 (p_0 is a start state)
+
+&emsp;2) p_i+1 -> delta(p_i, w_{i-1}), for i = 0, ... n-1 &emsp;( run is accepted if p_i+1 is the outcome of any transition function, delta )
+
+**All NFAs can be converted into an equivalent DFA**
+
+
+
+
