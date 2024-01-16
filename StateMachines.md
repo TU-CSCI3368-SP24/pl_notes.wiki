@@ -48,7 +48,7 @@ For example, for a run on an NFA:
 For any state machine it does not matter how you reach an accept state - so long as you reach one
 - because of this, in NFAs we can merge repetitive children in the tree and form a directed acyclic graph (DAG)
   - similar to a tree but a node can have two parents
-- 
+
 
 
 
