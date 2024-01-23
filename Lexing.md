@@ -1,10 +1,8 @@
 # Lexing
-### Syntax 
-_the shape of things_
-- Lexing: recognizing words
-  - Goal: to convert a string of characters into a string of tokens (primitive level of syntax)
-  - Tokens: Category or type, and string or lexeme i.e. <integer, "738">
-- Parsing: recognizing "sentences" / compositional structure of our languages
-### Semantics 
-_the meaning of things_
+
+Lexing is the first part of defining the **syntax** of a language. Syntax is concerned with the shape or form of code, and is contrasted with semantics: the meaning of the code. Lexing categorizes the characters of a program into a stream of tokens.
+
+Tokens are analogous to words, and are usually represented as a tuple of a category (or type) and lexeme (or string. For instance,  `<integer, "738">`.
+
+Lexing occurs before parsing in the "reading" part of a REPL.
 
