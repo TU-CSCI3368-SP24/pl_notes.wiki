@@ -65,6 +65,4 @@ Who's productions must be chosen by looking ahead in the sequence of tokens. Now
 
 ## Additional Resources
 
-[Wikipedia](https://en.wikipedia.org/wiki/LL_parser)
-
-[Cornell](https://www.cs.cornell.edu/courses/cs4120/2023sp/notes.html?id=topdown)
+[Wikipedia](https://en.wikipedia.org/wiki/LL_parser) provides a good overview of LL parsing, and [Cornell](https://www.cs.cornell.edu/courses/cs4120/2023sp/notes.html?id=topdown) goes a little more in depth. Princeton has [a neat visualizer](https://www.cs.princeton.edu/courses/archive/spring20/cos320/LL1/) to better understand how LL parsing works.
