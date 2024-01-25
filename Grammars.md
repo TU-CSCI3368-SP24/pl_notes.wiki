@@ -29,7 +29,7 @@ $+ \times 734$
 
 The productions can be chosen by looking at the next token in the sequence. This example would be a `LL(1)` parser, because it's look-ahead value would be `1`, and the next expanded expression will always be the leftmost. Princeton has [a neat visualizer](https://www.cs.princeton.edu/courses/archive/spring20/cos320/LL1/) for this process.
 
-## Example LL(1) Implementation in Haskell
+### Implementation in Haskell
 
 ```haskell
 data Token = IntTok Int | MultTok | PlusTok deriving (Show, Eq)
@@ -55,7 +55,7 @@ parseE (MultTok:toks) =
 parseE ((IntTok x):toks) = (IntExpr x, toks)
 ```
 
-## LL(1) Parsing Limitations
+### Limitations
 
 Clearly, this method of parsing is simple but does not work for other notations. Take the infix expression:
 
