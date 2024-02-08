@@ -1,1 +1,5 @@
-LR_Parsing
+# LR_Parsing 
+
+## Today's Notetakers: 
+- Choudhry Abdullah
+
