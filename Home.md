@@ -4,4 +4,4 @@ Welcome to the pl_notes wiki! WE will collect lecture notes here.
 * [Lexing](Lexing)
 * [Finite State Machines](Finite-State-Machines)
 * [Grammars](Grammars)
-* [Parsing](LRParsing)
+* [Parsing](LR-Parsing)
