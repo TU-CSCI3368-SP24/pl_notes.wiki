@@ -2,6 +2,6 @@ Welcome to the pl_notes wiki! WE will collect lecture notes here.
 
 # Topics
 * [Lexing](Lexing)
-* [Finite State Machines](FiniteStateMachines)
+* [Finite State Machines](Finite-State-Machines)
 * [Grammars](Grammars)
 * [Parsing](LRParsing)
