@@ -68,4 +68,4 @@ There is a goto step after reduce which remember the state the item was pushed o
 
 I found this video helpful in explaining
 
-[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/YOUTUBE_VIDEO_ID_HERE/0.jpg)](https://www.youtube.com/watch?v=8UDWd-Axd5A) 
+[![IMAGE ALT TEXT HERE](https://www.youtube.com/watch?v=8UDWd-Axd5A/0.jpg)](https://www.youtube.com/watch?v=8UDWd-Axd5A) 
