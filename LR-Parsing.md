@@ -63,4 +63,9 @@ So when 7 gets read
 
 It becomes Int.
 
-There is a goto step after reduce which remember the state the item was pushed on to the stack and it return to the state after reduce 
+There is a goto step after reduce which remember the state the item was pushed on to the stack and it return to the state after reduce.
+
+
+I found this video helpful in explaining
+
+[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/YOUTUBE_VIDEO_ID_HERE/0.jpg)](https://www.youtube.com/watch?v=YOUTUBE_VIDEO_ID_HERE) 
