@@ -132,6 +132,12 @@ $+ \times 734$
 
 The productions can be chosen by looking at the next token in the sequence. This example would be a `LL(1)` parser, because it's look-ahead value would be `1`, and the next expanded expression will always be the leftmost. Princeton has [a neat visualizer](https://www.cs.princeton.edu/courses/archive/spring20/cos320/LL1/) for this process.
 
+### Algorithm for LL(1) parsing
+
+1. Find leftmost unexpanded node in tree
+1. If the node has a NT, use that NT and next Token in the stream to choose a rule to expand by
+1. If the node has a terminal, consume matching Token for the terminal.
+
 ### Implementation in Haskell
 
 ```haskell
