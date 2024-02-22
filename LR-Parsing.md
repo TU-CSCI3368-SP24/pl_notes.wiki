@@ -22,8 +22,8 @@ For an LR parser, we will not decide which production to use until we have all t
 * What we are trying to build
 
 ### Operations:
-Shift - accept token stream, put on stack
-Reduce - pop elements from stack for a production for target
+* Shift - accept token stream, put on stack
+* Reduce - pop elements from stack for a production for target
 
 #### Example:
 
