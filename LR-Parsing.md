@@ -76,13 +76,7 @@ iii: E -> E . + int
    E -> E . x int
 ```
 
-
-I found this video helpful in explaining
-
-[![IMAGE ALT TEXT HERE](https://www.youtube.com/watch?v=8UDWd-Axd5A/0.jpg)](https://www.youtube.com/watch?v=8UDWd-Axd5A) 
-
-
-Random sample grammar:
+### Random sample grammar:
 
 ```
 S  -> 	a E b
@@ -90,3 +84,8 @@ S  -> 	a E b
 E ->	F x
 F ->	y
 ```
+
+# Extra Resources
+
+* I found [this video](https://www.youtube.com/watch?v=8UDWd-Axd5A/0.jpg) helpful in explaining
+
