@@ -28,7 +28,9 @@ This lecture delved into the foundational aspects of lambda calculus, focusing o
 - **A:** Booleans are encoded as functions that take two paths (true and false) and choose one based on the condition. They are used in conditional expressions and operations that depend on true/false evaluations.
 
 λ tc fc • if b then tc else fc
+
 True —> λ tc fc • tc
+
 False —> λ tc fc • fc
 
 - **Q:** What are Church numerals and how do they represent numbers?
