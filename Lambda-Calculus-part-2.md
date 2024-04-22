@@ -17,7 +17,7 @@ The key concept is that types in the lambda calculus are encoded as their own de
 λ tc fc . if b then tc else fc
 True —> λ tc fc • tc
 False —> λ tc fc • fc
-``
+```
 
 ## Church Numerals: Naturals in the Lambda Calculus
 - **Church Numerals:** The lambda calculus represent natural numbers by encoding the process of applying a function a specific number of times. A church numeral is thus a function that takes two inputs: a function `f` and base case `x`, and applies `f` to `x` a certain number of times. For example, the number 0 is represented by a function that does not apply the input function at all, while 1 represents a single application.
