@@ -111,4 +111,4 @@ def main():
 if __name__ == "__main__":
     main()
 ```
-[really interesting video if you're still curious about python dunder methods](https://www.youtube.com/watch?v=IFjuQmlwXgU)
+[really interesting video if you're curious about python dunder methods and destructor](https://www.youtube.com/watch?v=IFjuQmlwXgU)
