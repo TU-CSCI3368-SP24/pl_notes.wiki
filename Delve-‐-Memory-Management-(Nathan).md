@@ -41,6 +41,7 @@ fn main() {
     println!("Vector after pushing: {:?}", v);
 }
 ```
+[rust borrow checker resources](https://doc.rust-lang.org/1.8.0/book/references-and-borrowing.html)
 ## Memory Management in C++
 
 - **Overview**
