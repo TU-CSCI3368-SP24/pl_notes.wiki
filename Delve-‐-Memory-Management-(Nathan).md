@@ -91,6 +91,7 @@ int main() {
   - Performance overhead associated with garbage collection.
   - Less control over memory allocation and timing of memory reclamation can be a drawback in high-performance applications.
 
+**Example** Python's automatic garbage collection and destructor method
 ```python
 class Resource:
     def __init__(self, id):
