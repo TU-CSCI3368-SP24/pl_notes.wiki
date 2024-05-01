@@ -73,7 +73,7 @@ int main() {
     return 0;
 }
 ```
-[c++ supplementary resource](https://www.youtube.com/watch?v=AmjoK55h68Y)
+[c++ supplementary resource, love this guy](https://www.youtube.com/watch?v=AmjoK55h68Y)
 
 ## Memory Management in Python
 
