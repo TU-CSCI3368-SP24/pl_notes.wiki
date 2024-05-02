@@ -1,7 +1,7 @@
 An esoteric programming language, often called an esolang, is a type of programming language that's designed more for fun, to challenge the norms of language design, or to experiment with quirky ideas than for practical everyday use. Some examples of these languages are:
 
 
-- **Brainfuck**: This language is known for its extremely minimalistic design, consisting of only eight commands and a data pointer. Despite its simplicity, it's Turing complete, meaning it can perform any computation given enough time and memory.
+- **Brainf*ck**: This language is known for its extremely minimalistic design, consisting of only eight commands and a data pointer. Despite its simplicity, it's Turing complete, meaning it can perform any computation given enough time and memory.
 
 - **Chicken**: Unique for using only the word "chicken" as its command, repeated a different number of times to signify different operations. It's an exploration of extreme syntactic minimalism in programming.
 
