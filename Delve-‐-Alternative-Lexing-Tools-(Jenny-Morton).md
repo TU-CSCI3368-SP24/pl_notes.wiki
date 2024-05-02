@@ -66,7 +66,8 @@ scanTokens str = go ('\n',[],str)
                 AlexError err ->  Nothing
                 AlexSkip  inp' len     -> go inp'
                 AlexToken inp' len act -> fmap ((act (take len str)):) (go inp')
-}```
+}
+```
 
 
 # Lexers
