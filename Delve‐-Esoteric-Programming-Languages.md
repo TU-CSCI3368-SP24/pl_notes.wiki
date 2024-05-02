@@ -1,7 +1,7 @@
 An esoteric programming language, often called an esolang, is a type of programming language that's designed more for fun, to challenge the norms of language design, or to experiment with quirky ideas than for practical everyday use. Some examples of these languages are:
 
 
-- **Brainfuck**: This language is known for its extremely minimalistic design, consisting of only eight commands and a data pointer. Despite its simplicity, it's Turing complete, meaning it can perform any computation given enough time and memory.
+- **Brainf*ck**: This language is known for its extremely minimalistic design, consisting of only eight commands and a data pointer. Despite its simplicity, it's Turing complete, meaning it can perform any computation given enough time and memory.
 
 - **Chicken**: Unique for using only the word "chicken" as its command, repeated a different number of times to signify different operations. It's an exploration of extreme syntactic minimalism in programming.
 
@@ -21,7 +21,7 @@ An esoteric programming language, often called an esolang, is a type of programm
 
 - **INTERCAL**: Short for "Compiler Language With No Pronounceable Acronym," INTERCAL is designed to be as different from conventional programming paradigms as possible, featuring commands like `PLEASE` to make the code more polite.
 
-- **Cow**: Inspired by Brainfuck, this language uses a vocabulary derived from the word "moo" (like "mOo", "moO", "Moo", etc.). It's designed to be Turing-complete and operates similarly to Brainfuck but with a more bovine-themed twist.
+- **Cow**: Inspired by Brainf*ck, this language uses a vocabulary derived from the word "moo" (like "mOo", "moO", "Moo", etc.). It's designed to be Turing-complete and operates similarly to Brainf*ck but with a more bovine-themed twist.
 
 - **Rockstar**: A recent addition to the esoteric language scene, designed to allow programmers to write code in the style of rock song lyrics. It's both a parody of and a tribute to classic rock and heavy metal aesthetics.
 
