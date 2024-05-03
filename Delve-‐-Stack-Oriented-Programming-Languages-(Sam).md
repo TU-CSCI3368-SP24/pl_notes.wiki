@@ -89,3 +89,7 @@ Here are some example Piet programs:
 ### Deliverable
 
 I wrote a Piet interpreter and Forth translator if you wanna play with it! --> [https://github.com/svader0/piet_tool](https://github.com/svader0/piet_tool)
+
+This image (it's very small in size) prints "FOGARTY" if you run it!
+
+![https://github.com/TU-CSCI3368-SP24/pl_notes/blob/main/FORGARTY_PIET.png?raw=true](https://github.com/TU-CSCI3368-SP24/pl_notes/blob/main/FORGARTY_PIET.png?raw=true)
