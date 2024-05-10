@@ -15,4 +15,7 @@ The cool thing is that I was actually able to do the calculations on a real quan
 
 Here is the demo video!
 
+further reading: https://quantumai.google/openfermion/tutorials/circuits_2_diagonal_coulomb_trotter
+https://en.wikipedia.org/wiki/List_of_quantum_logic_gates
+
 https://youtu.be/MhbyFJDikcQ
